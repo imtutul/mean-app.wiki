@@ -1,1 +1,1 @@
-This repository will 
+This repository will build for generate mean app 
